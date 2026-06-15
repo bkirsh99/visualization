@@ -8,94 +8,44 @@ For this assignment, I used the Toronto Beaches Water Quality dataset from the C
 
 ## Visualization 1: Excel
 
-### What software did you use to create your data visualization?
+# Toronto Beaches Water Quality Visualizations
 
-I used Microsoft Excel to create this visualization. PivotTables were used to aggregate the data by year and beach, and a multi-line chart was used to display changes in average E. coli levels over time across Toronto beaches.
+For this assignment, I used the Toronto Beaches Water Quality dataset from the City of Toronto Open Data Portal. The dataset includes E. coli measurements from Toronto beaches, collection dates, beach names, site names, and geographic coordinates.
 
----
+## Visualization 1: Excel Line Chart
 
-### Who is your intended audience?
+### Software used
 
-The intended audience includes Toronto residents, beach visitors, environmental researchers, and public health officials. The visualization is designed for viewers who want to compare long-term water quality trends across beaches in an accessible and familiar format.
+I used Microsoft Excel. I created a PivotTable to calculate the average E. coli level by year and beach, then used a multi-line chart to show changes over time.
 
----
+### Intended audience
 
-### What information or message are you trying to convey with your visualization?
+My intended audience is Toronto residents, beach visitors, public health workers, and environmental groups who want to understand long-term beach water quality trends.
 
-The visualization shows how average E. coli levels have changed over time at different Toronto beaches. By comparing yearly averages across beaches, the chart highlights which beaches tend to experience higher contamination levels and whether water quality appears relatively stable or variable over time. The visualization also demonstrates that some beaches consistently report higher E. coli measurements than others.
+### Message
 
----
+This visualization shows how average E. coli levels changed over time across Toronto beaches. It communicates that some beaches have consistently higher E. coli levels than others, and that water quality can vary substantially between years.
 
-### What aspects of design did you consider when making your visualization? How did you apply them? With what elements of your plots?
+### Design choices
 
-Several design principles were considered when creating the chart:
+I used a line chart because the main goal was to show change over time. I aggregated daily site-level measurements into yearly beach averages to reduce clutter. I used a legend, axis labels, gridlines, and a clear title to make the chart easier to interpret. This supports cognitive load theory because simplifying the raw data helps viewers focus on the main trend rather than thousands of individual measurements.
 
-* **Use of line graphs:** A line graph was chosen because it effectively communicates trends over time.
-* **Color differentiation:** Different colored lines were used for each beach so viewers could distinguish beaches more easily.
-* **Simplified aggregation:** Instead of plotting every daily measurement, yearly averages were used to reduce clutter and improve readability.
-* **Gridlines and axis labels:** Gridlines and clear labels were added to help viewers estimate values and interpret the chart accurately.
-* **Legend placement:** The legend was positioned outside the main plotting area to reduce overlap with the data.
+### Reproducibility
 
-These choices helped reduce visual clutter and improved the viewer’s ability to compare beaches across years.
+Excel is only partly reproducible because some steps, such as chart formatting, may be manual. To improve reproducibility, I documented the steps used: clean missing E. coli values, group by year and beach using a PivotTable, calculate average E. coli, then insert a line chart.
 
----
+### Accessibility
 
-### How did you ensure that your data visualizations are reproducible? If the tool you used to make your data visualization is not reproducible, how will this impact your data visualization?
+I used a clear title, readable axis labels, gridlines, and a legend. I avoided unnecessary 3D effects or decorative styling. I also tried to avoid relying only on color by using labels and consistent chart structure. This follows accessibility best practices, including the importance of readable contrast.
 
-Excel is less reproducible than programming-based tools because some cleaning and formatting steps may be performed manually. To improve reproducibility, I documented all aggregation and formatting steps used to create the visualization, including how PivotTables were constructed and how yearly averages were calculated.
+### Impacted communities
 
-Although another user could recreate the visualization using the same dataset and instructions, manual workflows increase the possibility of inconsistencies or undocumented changes.
+This visualization could affect Toronto swimmers, families, tourists, and communities near beaches. It may also be useful for public health agencies and environmental organizations communicating water quality risks.
 
----
+### Feature selection
 
-### How did you ensure that your data visualization is accessible?
+I included collectionDate, beachName, and eColi because they directly support the time-series question. I excluded comments, geometry, x, y, and siteName because the chart focuses on beach-level yearly trends rather than exact sampling locations.
 
-Accessibility considerations included:
+### Underwater labour
 
-* using readable font sizes,
-* including clear axis labels and titles,
-* selecting distinguishable line colors,
-* reducing clutter by aggregating yearly averages,
-* and avoiding unnecessary visual effects or decorations.
-
-The chart was designed so viewers could understand the main trends without requiring advanced statistical knowledge.
-
----
-
-### Who are the individuals and communities who might be impacted by your visualization?
-
-The visualization may impact swimmers, families, tourists, and local residents who use Toronto beaches recreationally. Public health organizations and environmental advocacy groups may also use similar visualizations to communicate water quality concerns and beach safety trends. Communities located near beaches with consistently elevated E. coli levels may be particularly affected.
-
----
-
-### How did you choose which features of your chosen dataset to include or exclude from your visualization?
-
-I included:
-
-* collectionDate,
-* beachName,
-* and eColi measurements.
-
-These variables were directly relevant for analyzing changes in water quality over time.
-
-I excluded:
-
-* geographic coordinates,
-* comments,
-* and individual site-level identifiers.
-
-These fields were excluded because the visualization focused on broader beach-level temporal trends rather than precise geographic sampling locations.
-
----
-
-### What ‘underwater labour’ contributed to your final data visualization product?
-
-A significant amount of invisible work contributed to the final visualization. This included:
-
-* cleaning missing values,
-* converting dates into yearly groupings,
-* correcting numeric formatting issues,
-* creating PivotTables,
-* experimenting with different chart types,
-* reducing clutter from earlier versions of the visualization,
-* and refining labels, legends, and formatting to improve readability.
+The invisible labour included cleaning missing values, converting dates into years, creating a PivotTable, correcting numeric formatting, testing different chart types, and refining the legend and axis labels.
